@@ -18,16 +18,16 @@ function Universe() {
           <img src="media/Mutualfunds.png" alt="Mutual Funds" />
         </div>
         <div className="col-4 p-3 mt-5">
-          <img src="media/optiontrading.png" alt="Option Trading" />
+          <img src="media/Optiontrading.png" alt="Option Trading" />
         </div>
         <div className="col-4 p-3 mt-5">
-          <img src="media/Track.png" alt="Track" />
+          <img src="media/track.png" alt="Track" />
         </div>
         <div className="col-4 p-3 mt-5">
           <img src="media/case.png" alt="Case" />
         </div>
         <div className="col-4 p-3 mt-5">
-          <img src="media/paisa.png" alt="Paisa" />
+          <img src="media/Paisa.png" alt="Paisa" />
         </div>
         <Link
           to="/signup"

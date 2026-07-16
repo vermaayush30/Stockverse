@@ -10,7 +10,7 @@ function PricingPage() {
     <>
       <Hero />
       <LeftSection
-        imageURL="media/invest.png"
+        imageURL="media/Invest.png"
         productName="Invest"
         productDesription="Our ultra-fast flagship trading platform with streaming market data, advanced charts, an elegant UI, and more. Enjoy the Invest experience seamlessly on your Android and iOS devices."
         tryDemo=""
